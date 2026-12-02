@@ -5,26 +5,81 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-      a {
-        color: green;
-      }
-      p a:link {
-        color: red;
-      }
-      p a:visited {
-        color: burlywood;
+      p ~ a {
+        background-color: red;
       }
       p + a {
         background-color: blue;
       }
-      div > p {
-        background-color: aqua;
+      a[href="tal"] {
+        background-color: chartreuse;
+      }
+      a[href*="enast"] {
+        background-color: gold;
+      }
+      a[href^="qwe"] {
+        background-color: blueviolet;
+      }
+      a[href$="ba"] {
+        background-color: fuchsia;
+      }
+      input[type="radio"]:checked {
+        border: 1px solid black;
+      }
+
+      input[type="radio"] {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 20px;
+        height: 20px;
+        border: 2px solid #000000;
+        border-radius: 50%;
+        cursor: pointer;
+      }
+
+      input[type="radio"]:checked {
+        border: 2px solid rgb(18, 21, 221);
+        background: radial-gradient(rgb(18, 141, 14) 40%, transparent 45%);
+      }
+      li:nth-child(2) {
+        background-color: darkgoldenrod;
+      }
+      li:nth-child(3) {
+        background-color: darkred;
+      }
+      li:nth-child(4) {
+        background-color: deeppink;
+      }
+      li:nth-last-child(1) {
+        background-color: black;
+      }
+      ol:first-child {
+        background-color: grey;
       }
     </style>
   </head>
   <body>
     <div>
-      <p>tal</p>
+      <p id="1">----------P1----------</p>
+      <a href="tal">-----A1-----</a>
+      <a href="salu2">-----A2-----</a>
+      <a href="holabuenastardes">-----A3-----</a>
+      <a href="qwerty">-----A4-----</a>
+      <a href="acaba">-----A5-----</a>
+      <p id="2">----------P2----------</p>
+      <p id="3">----------P3----------</p>
+      <form action="">
+        <input type="radio" name="t1" />
+        <input type="radio" name="t1" />
+        <input type="radio" name="t1" />
+      </form>
+      <ol>
+        <li>1</li>
+        <li>2</li>
+        <li>3</li>
+        <li>4</li>
+        <li>5</li>
+      </ol>
     </div>
   </body>
 </html>

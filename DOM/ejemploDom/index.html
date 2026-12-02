@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>A</p>
+    <p>B</p>
+    <img name="uno" />
+    <img name="dos" />
+    <script>
+      document.images["uno"].src = "1.gif";
+      document.images["dos"].src = "2.gif";
+
+      let imagenes = document.getElementsByTagName("img");
+      let parrafos = document.getElementsByTagName("p");
+      for (let i = 0; i < imagenes.length; i++) {
+        alert(imagenes[i].getAttribute("src"));
+        alert(parrafos[i].childNodes[0].nodeValue);
+      }
+    </script>
+  </body>
+</html>
