@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="d1">tal cual</div>
+    <ul>
+      <li>uno</li>
+      <li class="a">dos</li>
+      <li class="a">tres</li>
+    </ul>
+    <script>
+      let d1 = document.querySelectorAll("*");
+      console.log(d1[0].nodeName); //HTML
+      console.log(d1[1].nodeName); //HEAD
+      console.log(d1[2].nodeName); //META...
+
+      let d2 = document.querySelector("#d1");
+      console.log(d2.nodeName); //DIV
+
+      let d3 = document.querySelectorAll("div");
+      console.log(d3[0].id); //d1
+
+      let d4 = document.querySelectorAll(".a");
+      for (const e of d4) {
+        console.log(e.nodeName + " " + e.firstChild.nodeValue); //LI dos, LI tres
+      }
+    </script>
+  </body>
+</html>

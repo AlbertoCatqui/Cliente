@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+
+    <div id="id0">
+      Esto es un contenedor
+      <a href="http://uno.com">uno</a>
+      <div id="id1">
+        Esto es un bloque
+        <a href="http://dos.com">dos</a>
+        <input name="pruebas1" />
+        <input name="pruebas2" />
+      </div>
+    </div>
+
+    <script>
+      let d1 = document.querySelectorAll("div");
+      for (const e of d1) {
+        console.log(e.id + e.firstChild.nodeValue);
+      }
+
+      let d2 = document.querySelectorAll("a");
+      for (const e of d2) {
+        console.log(e.getAttribute("href"));
+      }
+
+      verNodos(document.getElementById("id1"));
+
+      function verNodos(nodo) {
+        hijosNodo = nodo.childNodes;
+        for (let i = 0; i < hijosNodo.length; i++) {
+          console.log(hijosNodo[i]);
+        }
+      }
+    </script>
+  </body>
+</html>

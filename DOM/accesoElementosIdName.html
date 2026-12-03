@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="#" name="fo">
+      <input type="text" name="nombre" value="pepe" />
+      <input type="submit" value="enviar" />
+    </form>
+    <div id="d1">tal cual</div>
+    <script>
+      let e1 = document.getElementsByName("nombre");
+      console.log(e1[0].nodeName + " " + e1[0].nodeType); //INPUT 1
+      console.log(e1[0].type + " " + e1[0].value); //text pepe
+      let e2 = document.getElementById("d1");
+      console.log(e2.nodeName); //DIV
+      console.log(e2.firstChild.nodeName + " " + e2.firstChild.nodeType); //#text 3
+      console.log(e2.firstChild.nodeValue); //tal cual
+    </script>
+  </body>
+</html>
