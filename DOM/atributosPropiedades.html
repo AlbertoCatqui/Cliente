@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <a></a>
+    <img />
+    <script>
+      let tal = document.querySelector("a");
+
+      tal.href = "https://google.com";
+      console.log(tal.href);
+
+      console.log(tal.getAttribute("href"));
+      tal.setAttribute("href", "www.bing.com");
+
+      console.log(tal.href);
+      console.log(tal.getAttribute("href"));
+    </script>
+  </body>
+</html>

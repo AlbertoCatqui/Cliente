@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="id0" style="background-color: lightblue">asdadasd</div>
+    <script>
+      let tal = document.querySelector("#id0");
+
+      let elemento1 = document.createElement("div");
+      elemento1.innerHTML = "<p>Al final del nodo</p>";
+      tal.append(elemento1);
+
+      let elemento2 = document.createElement("div");
+      elemento2.innerHTML = "<p>Al principio del nodo</p>";
+      tal.prepend(elemento2);
+
+      let elemento3 = document.createElement("div");
+      elemento3.innerHTML = "<p>Antes del nodo</p>";
+      tal.before(elemento3);
+
+      let elemento4 = document.createElement("div");
+      elemento4.innerHTML = "<p>Despues del nodo</p>";
+      tal.after(elemento4);
+
+      //Si no se asigna no aparece en ningun sitio en el DOM
+      let elemento5 = document.createElement("div");
+      elemento5.innerHTML = "<p>E5</p>";
+    </script>
+  </body>
+</html>

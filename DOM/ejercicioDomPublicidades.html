@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div
+      id="principal"
+      style="
+        border: solid 1px black;
+        height: 300px;
+        width: 700px;
+        margin: 0 auto;
+        background: lightsalmon;
+      "
+    ></div>
+    <script>
+      let mensajes = [
+        "Mensaje 1",
+        "Mensaje 2",
+        "Mensaje 3",
+        "Mensaje 4",
+        "Mensaje 5",
+        "Mensaje 6",
+      ];
+      let colores = [
+        "lightblue",
+        "lightcoral",
+        "lightcyan",
+        "lightgreen",
+        "lightgrey",
+      ];
+      contColores = 0;
+      mensajes.forEach(function (msj) {
+        let contenedor = document.createElement("div");
+
+        link.setAttribute("style", "background: " + colores[contColores] + "");
+        contColores++;
+        contenedor.innerHtml = msj;
+        fragment.appendChild(msj);
+      });
+    </script>
+  </body>
+</html>

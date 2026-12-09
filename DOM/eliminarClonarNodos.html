@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="id0" style="background-color: lightcyan">HolaBuenasTardes</div>
+    <script>
+      let tal = document.querySelector("#id0");
+
+      //copia del nodo y subnodos y se añade al final
+      let copiaProfundaTal = tal.cloneNode(true);
+      tal.after(copiaProfundaTal);
+
+      //copia solo del nodo y se añade al final
+      let copiaSuperficialTal = tal.cloneNode(false);
+      tal.after(copiaSuperficialTal);
+
+      //eliminar nodo original
+      tal.remove();
+
+      console.log(copiaProfundaTal.outerHTML);
+      console.log(copiaSuperficialTal.outerHTML);
+    </script>
+  </body>
+</html>

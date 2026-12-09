@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let tal = document.body;
+
+      let enlaces = [
+        "http://www.amazon.com",
+        "http://www.google.com",
+        "http://www.nasa.gov",
+      ];
+
+      let listaDesordenada = document.createElement("ul");
+
+      enlaces.forEach(function (enlace) {
+        let lista = document.createElement("li");
+        let link = document.createElement("a");
+
+        link.setAttribute("href", enlace);
+        link.innerHTML = enlace;
+
+        lista.appendChild(link);
+        listaDesordenada.appendChild(lista);
+      });
+
+      tal.append(listaDesordenada);
+    </script>
+  </body>
+</html>

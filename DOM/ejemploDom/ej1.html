@@ -6,7 +6,6 @@
     <title>Document</title>
   </head>
   <body>
-
     <div id="id0">
       Esto es un contenedor
       <a href="http://uno.com">uno</a>
@@ -34,7 +33,7 @@
       function verNodos(nodo) {
         hijosNodo = nodo.childNodes;
         for (let i = 0; i < hijosNodo.length; i++) {
-          console.log(hijosNodo[i]);
+          console.log(hijosNodo[i].nodeType);
         }
       }
     </script>

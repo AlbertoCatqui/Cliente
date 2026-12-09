@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ol id="listacolores"></ol>
+    <script>
+      let colores = ["Verde", "Azul", "Rojo"];
+      let i = 1;
+      let fragment = new DocumentFragment();
+      colores.forEach(function (color) {
+        let l = document.createElement("li");
+        l.value = i++ * 10;
+        l.innerHtml = color;
+        fragment.appendChild(l);
+      });
+      let lista = document.querySelector("#listacolores");
+      lista.appendChild(fragment);
+    </script>
+  </body>
+</html>
