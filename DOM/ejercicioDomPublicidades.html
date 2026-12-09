@@ -1,8 +1,7 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
   </head>
   <body>
@@ -14,9 +13,13 @@
         width: 700px;
         margin: 0 auto;
         background: lightsalmon;
+        position: relative;
       "
     ></div>
+
     <script>
+      let principal = document.getElementById("principal");
+
       let mensajes = [
         "Mensaje 1",
         "Mensaje 2",
@@ -25,22 +28,42 @@
         "Mensaje 5",
         "Mensaje 6",
       ];
+
       let colores = [
         "lightblue",
         "lightcoral",
         "lightcyan",
         "lightgreen",
         "lightgrey",
+        "lightpink",
       ];
-      contColores = 0;
-      mensajes.forEach(function (msj) {
-        let contenedor = document.createElement("div");
 
-        link.setAttribute("style", "background: " + colores[contColores] + "");
-        contColores++;
-        contenedor.innerHtml = msj;
-        fragment.appendChild(msj);
+      mensajes.forEach(function (msj, i) {
+        let mensaje = document.createElement("div");
+
+        mensaje.textContent = msj;
+        mensaje.style.background = colores[i];
+        mensaje.style.position = "absolute";
+
+        principal.appendChild(mensaje);
       });
+
+      function cambiarPosiciones() {
+        let divs = principal.getElementsByTagName("div");
+
+        for (let i = 0; i < divs.length; i++) {
+          divs[i].style.left =
+            Math.random() * (principal.clientWidth - divs[i].offsetWidth) +
+            "px";
+          divs[i].style.top =
+            Math.random() * (principal.clientHeight - divs[i].offsetHeight) +
+            "px";
+        }
+      }
+
+      cambiarPosiciones();
+
+      setInterval(cambiarPosiciones, 1000);
     </script>
   </body>
 </html>
