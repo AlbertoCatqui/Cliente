@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul>
+      <li></li>
+      <li></li>
+    </ul>
+
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+
+    <div id="1">
+      <p></p>
+      <div>
+        <p></p>
+      </div>
+      <p></p>
+    </div>
+    <div></div>
+    <div></div>
+    <div></div>
+
+    <a></a>
+    <a></a>
+    <a></a>
+
+    <script>
+      let cantidadMayor = 0;
+      let mayor;
+      let lista = document.querySelectorAll("*");
+      let igual1;
+      let igual2;
+      console.log(mayor);
+
+      for (let i = 0; i < lista.length; i++) {
+        let tal = document.getElementsByTagName(lista[i].tagName);
+
+        if (tal.length > cantidadMayor) {
+          cantidadMayor = tal.length;
+          mayor = lista[i].tagName;
+        }
+      }
+
+      console.log("Hay mas cantidad de " + mayor + ", hay " + cantidadMayor);
+      console.log(document.children.length + " docuement");
+
+      console.log(
+        document.getElementById("1").children.length + " div con id = 1",
+      );
+    </script>
+  </body>
+</html>
